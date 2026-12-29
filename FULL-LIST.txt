@@ -1,0 +1,34 @@
+SATELLITES FULL LIST — 33 records — OWN GAUNTLET
+SAT-leo | Satellites | Leo | simulator included
+SAT-meo | Satellites | Meo | simulator included
+SAT-geo | Satellites | Geo | simulator included
+SAT-heo | Satellites | Heo | simulator included
+SAT-polar-orbit | Satellites | Polar Orbit | simulator included
+SAT-sun-synchronous | Satellites | Sun Synchronous | simulator included
+SAT-cubesat | Satellites | Cubesat | simulator included
+SAT-smallsat | Satellites | Smallsat | simulator included
+SAT-bus-design | Satellites | Bus Design | simulator included
+SAT-payload | Satellites | Payload | simulator included
+SAT-solar-arrays | Satellites | Solar Arrays | simulator included
+SAT-batteries | Satellites | Batteries | simulator included
+SAT-attitude-control | Satellites | Attitude Control | simulator included
+SAT-propulsion-basics | Satellites | Propulsion Basics | simulator included
+SAT-telemetry | Satellites | Telemetry | simulator included
+SAT-ground-station | Satellites | Ground Station | simulator included
+SAT-mission-ops | Satellites | Mission Ops | simulator included
+SAT-kepler-laws | Satellites | Kepler Laws | simulator included
+SAT-orbital-period | Satellites | Orbital Period | simulator included
+SAT-hohmann-transfer | Satellites | Hohmann Transfer | simulator included
+SAT-delta-v | Satellites | Delta V | simulator included
+SAT-lagrange-points | Satellites | Lagrange Points | simulator included
+SAT-link-budget | Satellites | Link Budget | simulator included
+SAT-antenna-gain | Satellites | Antenna Gain | simulator included
+SAT-free-space-loss | Satellites | Free Space Loss | simulator included
+SAT-remote-sensing | Satellites | Remote Sensing | simulator included
+SAT-gnss-basics | Satellites | Gnss Basics | simulator included
+SAT-systems-engineering | Satellites | Systems Engineering | simulator included
+SAT-mass-budget | Satellites | Mass Budget | simulator included
+SAT-testing | Satellites | Testing | simulator included
+SAT-licensing | Satellites | Licensing | simulator included
+SAT-debris-safety | Satellites | Debris Safety | simulator included
+SAT-honest-limits | Satellites | Honest Limits | simulator included
